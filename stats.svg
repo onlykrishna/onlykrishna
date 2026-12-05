@@ -1,57 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" fill="none">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0F0D"/>
-      <stop offset="100%" stop-color="#101713"/>
+    <linearGradient id="hudBg" x1="0" y1="0" x2="1200" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B09"/>
+      <stop offset="100%" stop-color="#0D1512"/>
+    </linearGradient>
+    <linearGradient id="hudSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B7F34A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#B7F34A" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <!-- Left Card: GitHub Activity Snapshot -->
-  <rect x="0" y="0" width="588" height="210" rx="14" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.09"/>
-  <text x="28" y="38" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="0.05em">GITHUB ACTIVITY SNAPSHOT</text>
-  <line x1="28" y1="54" x2="560" y2="54" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <!-- Left HUD: Live Telemetry -->
+  <rect x="0" y="0" width="588" height="224" rx="16" fill="url(#hudBg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <path d="M 14 30 V 14 H 30" stroke="#B7F34A" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 558 14 H 574 V 30" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
 
-  <!-- Stat 1 -->
-  <text x="28" y="106" fill="#F5F7F5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800">148</text>
-  <text x="28" y="130" fill="#A1AAA3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Contributions (12 mo)</text>
+  <circle cx="34" cy="36" r="4" fill="#B7F34A">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="40" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.06em">LIVE TELEMETRY // 12-MONTH ACTIVITY</text>
+  <line x1="28" y1="56" x2="560" y2="56" stroke="#FFFFFF" stroke-opacity="0.08"/>
 
-  <!-- Stat 2 -->
-  <text x="220" y="106" fill="#B7F34A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800">60</text>
-  <text x="220" y="130" fill="#A1AAA3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Active Coding Days</text>
+  <text x="28" y="112" fill="#F5F7F5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="900">169</text>
+  <text x="28" y="136" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Contributions</text>
 
-  <!-- Stat 3 -->
-  <text x="404" y="106" fill="#F5F7F5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800">16</text>
-  <text x="404" y="130" fill="#A1AAA3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Curated Public Repos</text>
+  <text x="220" y="112" fill="#B7F34A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="900">61</text>
+  <text x="220" y="136" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Active Days</text>
 
-  <text x="28" y="176" fill="#626C65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Focus: 8 Flutter/Dart  ·  6 TypeScript/JS  ·  1 Python AI  ·  1 CSS</text>
+  <text x="404" y="112" fill="#22D3EE" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="900">16</text>
+  <text x="404" y="136" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Project Repos</text>
 
-  <!-- Right Card: Language Distribution -->
-  <rect x="612" y="0" width="588" height="210" rx="14" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.09"/>
-  <text x="640" y="38" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="0.05em">LANGUAGE DISTRIBUTION (BY PUBLIC REPO)</text>
-  <line x1="640" y1="54" x2="1172" y2="54" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <rect x="28" y="160" width="532" height="36" rx="8" fill="#0B110E" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <text x="42" y="182" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Active Split: <tspan fill="#CBD5E1">8 Flutter/Dart  ·  4 TypeScript  ·  2 JavaScript  ·  1 Python</tspan></text>
 
-  <!-- Stacked Progress Bar (width 532px: 50%=266, 25%=133, 12.5%=66.5, 6.25%=33.25, 6.25%=33.25) -->
-  <rect x="640" y="76" width="264" height="12" rx="6" fill="#00B4AB"/>
-  <rect x="907" y="76" width="131" height="12" rx="3" fill="#3178C6"/>
-  <rect x="1041" y="76" width="65" height="12" rx="3" fill="#F1E05A"/>
-  <rect x="1109" y="76" width="31" height="12" rx="3" fill="#3572A5"/>
-  <rect x="1143" y="76" width="29" height="12" rx="6" fill="#B7F34A"/>
+  <!-- Right HUD: Language Matrix -->
+  <rect x="612" y="0" width="588" height="224" rx="16" fill="url(#hudBg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <path d="M 626 30 V 14 H 642" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 1170 14 H 1186 V 30" stroke="#B7F34A" stroke-opacity="0.7" stroke-width="1.8" stroke-linecap="round"/>
 
-  <!-- Legend Row 1 -->
-  <circle cx="646" cy="122" r="5" fill="#00B4AB"/>
-  <text x="658" y="126" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Dart / Flutter  <tspan fill="#A1AAA3">50.0% (8)</tspan></text>
+  <text x="640" y="40" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.06em">LANGUAGE MATRIX // AUTO-SYNCED</text>
+  <line x1="640" y1="56" x2="1172" y2="56" stroke="#FFFFFF" stroke-opacity="0.08"/>
 
-  <circle cx="906" cy="122" r="5" fill="#3178C6"/>
-  <text x="918" y="126" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">TypeScript  <tspan fill="#A1AAA3">25.0% (4)</tspan></text>
-
-  <!-- Legend Row 2 -->
-  <circle cx="646" cy="154" r="5" fill="#F1E05A"/>
-  <text x="658" y="158" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">JavaScript      <tspan fill="#A1AAA3">12.5% (2)</tspan></text>
-
-  <circle cx="906" cy="154" r="5" fill="#3572A5"/>
-  <text x="918" y="158" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Python      <tspan fill="#A1AAA3">6.25% (1)</tspan></text>
-
-  <!-- Legend Row 3 -->
-  <circle cx="646" cy="184" r="5" fill="#B7F34A"/>
-  <text x="658" y="188" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">CSS / Web UI    <tspan fill="#A1AAA3">6.25% (1)</tspan></text>
+  <rect x="640.0" y="82" width="262.0" height="10" rx="5" fill="#00B4AB"><animate attributeName="opacity" values="0.75;1;0.75" dur="2.4s" repeatCount="indefinite"/></rect><rect x="904.0" y="82" width="130.0" height="10" rx="2" fill="#3178C6"><animate attributeName="opacity" values="0.75;1;0.75" dur="2.8s" repeatCount="indefinite"/></rect><rect x="1036.0" y="82" width="64.0" height="10" rx="2" fill="#F1E05A"><animate attributeName="opacity" values="0.75;1;0.75" dur="3.2s" repeatCount="indefinite"/></rect><rect x="1102.0" y="82" width="31.0" height="10" rx="2" fill="#3572A5"><animate attributeName="opacity" values="0.75;1;0.75" dur="3.6s" repeatCount="indefinite"/></rect><rect x="1135.0" y="82" width="31.0" height="10" rx="5" fill="#B7F34A"><animate attributeName="opacity" values="0.75;1;0.75" dur="4.0s" repeatCount="indefinite"/></rect>
+  <circle cx="646" cy="122" r="4.5" fill="#00B4AB"/><text x="658" y="126" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Dart / Flutter <tspan fill="#94A3B8">50.0% (8)</tspan></text><circle cx="914" cy="122" r="4.5" fill="#3178C6"/><text x="926" y="126" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">TypeScript <tspan fill="#94A3B8">25.0% (4)</tspan></text><circle cx="646" cy="152" r="4.5" fill="#F1E05A"/><text x="658" y="156" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">JavaScript <tspan fill="#94A3B8">12.5% (2)</tspan></text><circle cx="914" cy="152" r="4.5" fill="#3572A5"/><text x="926" y="156" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Python <tspan fill="#94A3B8">6.2% (1)</tspan></text><circle cx="646" cy="182" r="4.5" fill="#B7F34A"/><text x="658" y="186" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">CSS <tspan fill="#94A3B8">6.2% (1)</tspan></text>
 </svg>

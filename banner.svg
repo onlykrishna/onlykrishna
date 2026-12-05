@@ -1,62 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#080B0A"/>
-      <stop offset="55%" stop-color="#0D1310"/>
-      <stop offset="100%" stop-color="#111A15"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050706"/>
+      <stop offset="50%" stop-color="#0A100D"/>
+      <stop offset="100%" stop-color="#071214"/>
     </linearGradient>
-    <radialGradient id="accentGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 80) rotate(135) scale(460 280)">
-      <stop offset="0%" stop-color="#B7F34A" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#B7F34A" stop-opacity="0"/>
+
+    <radialGradient id="limeAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 110) rotate(135) scale(480 300)">
+      <stop offset="0%" stop-color="#B7F34A" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050706" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="lineGrad" x1="80" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#B7F34A"/>
-      <stop offset="100%" stop-color="#22C55E" stop-opacity="0.1"/>
+
+    <radialGradient id="cyanAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 280) rotate(45) scale(380 220)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050706" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B7F34A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#B7F34A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+
+    <linearGradient id="accentLine" x1="88" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B7F34A"/>
+      <stop offset="55%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="cyberGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#B7F34A" fill-opacity="0.12"/>
     </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="340" rx="18"/>
+    </clipPath>
+
+    <path id="traceTop" d="M 520 44 H 780 L 812 76 H 836"/>
+    <path id="traceBottom" d="M 88 296 H 760 L 792 264 H 836"/>
   </defs>
 
-  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
-  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="320" rx="16" fill="url(#accentGlow)"/>
-  <rect x="1" y="1" width="1198" height="318" rx="15" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Grid -->
+    <rect width="1200" height="340" rx="18" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" rx="18" fill="url(#cyberGrid)"/>
+    <rect width="1200" height="340" rx="18" fill="url(#limeAura)"/>
+    <rect width="1200" height="340" rx="18" fill="url(#cyanAura)"/>
 
-  <!-- Left Accent Bar -->
-  <rect x="64" y="68" width="4" height="184" rx="2" fill="#B7F34A"/>
+    <!-- Animated Light Sweep -->
+    <rect x="-320" y="0" width="320" height="340" fill="url(#sweepGrad)">
+      <animate attributeName="x" from="-320" to="1280" dur="7s" repeatCount="indefinite"/>
+    </rect>
 
-  <!-- Status Pill -->
-  <rect x="88" y="68" width="248" height="28" rx="14" fill="#B7F34A" fill-opacity="0.1" stroke="#B7F34A" stroke-opacity="0.35"/>
-  <circle cx="106" cy="82" r="4" fill="#B7F34A"/>
-  <text x="120" y="86" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">SOFTWARE ENGINEER · @ONLYKRISHNA</text>
+    <!-- Animated Circuit Traces -->
+    <use href="#traceTop" stroke="#B7F34A" stroke-opacity="0.22" stroke-width="1.2"/>
+    <use href="#traceBottom" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.2"/>
 
-  <!-- Primary Heading -->
-  <text x="88" y="152" fill="#F5F7F5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.02em">Krishna Maurya</text>
+    <circle r="3" fill="#B7F34A">
+      <animateMotion dur="3.6s" repeatCount="indefinite">
+        <mpath href="#traceTop"/>
+      </animateMotion>
+    </circle>
+    <circle r="3" fill="#22D3EE">
+      <animateMotion dur="4.4s" repeatCount="indefinite">
+        <mpath href="#traceBottom"/>
+      </animateMotion>
+    </circle>
 
-  <!-- Subtitle -->
-  <text x="88" y="192" fill="#A1AAA3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Flutter &amp; Mobile Engineering · On-Device AI / RAG · Full-Stack Systems</text>
+    <!-- HUD Corner Brackets -->
+    <path d="M 22 44 V 22 H 44" stroke="#B7F34A" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 1156 22 H 1178 V 44" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 22 296 V 318 H 44" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 1156 318 H 1178 V 296" stroke="#B7F34A" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
 
-  <!-- Divider -->
-  <rect x="88" y="216" width="460" height="2" rx="1" fill="url(#lineGrad)"/>
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="1198" height="338" rx="17" stroke="#FFFFFF" stroke-opacity="0.09"/>
 
-  <!-- Metadata Row -->
-  <text x="88" y="248" fill="#8E9891" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Aeologic Technologies  ·  ex-Grazitti Interactive  ·  B.Tech CSE (8.56 CGPA)</text>
+    <!-- Left Neon Spine -->
+    <rect x="60" y="64" width="4" height="206" rx="2" fill="url(#accentLine)"/>
 
-  <!-- Right Code Card Visual -->
-  <g transform="translate(836, 62)">
-    <rect width="300" height="196" rx="12" fill="#0B0F0D" stroke="#FFFFFF" stroke-opacity="0.1"/>
-    <circle cx="20" cy="20" r="4.5" fill="#EF4444" fill-opacity="0.75"/>
-    <circle cx="36" cy="20" r="4.5" fill="#F59E0B" fill-opacity="0.75"/>
-    <circle cx="52" cy="20" r="4.5" fill="#22C55E" fill-opacity="0.75"/>
-    <text x="72" y="24" fill="#626C65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">engineer.config.ts</text>
-    <line x1="0" y1="38" x2="300" y2="38" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <!-- Status Pill with Pulsing Beacon -->
+    <rect x="84" y="64" width="292" height="28" rx="14" fill="#B7F34A" fill-opacity="0.09" stroke="#B7F34A" stroke-opacity="0.38"/>
+    <circle cx="102" cy="78" r="7" fill="#B7F34A" fill-opacity="0.25">
+      <animate attributeName="r" values="4;9;4" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.45;0.05;0.45" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="102" cy="78" r="4" fill="#B7F34A"/>
+    <text x="118" y="82.5" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em">SYSTEM.ONLINE // @ONLYKRISHNA</text>
 
-    <text x="18" y="64" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">const <tspan fill="#FBBF24">focus</tspan> = [</text>
-    <text x="32" y="88" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"Flutter &amp; Clean Arch",</text>
-    <text x="32" y="110" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"Local LLMs &amp; RAG",</text>
-    <text x="32" y="132" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"React / Next.js / TS",</text>
-    <text x="32" y="154" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"FastAPI &amp; Node.js"</text>
-    <text x="18" y="176" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">];</text>
+    <!-- Primary Title -->
+    <text x="84" y="152" fill="#F5F7F5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-0.03em">Krishna Maurya</text>
+
+    <!-- Role Line -->
+    <text x="84" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">
+      Software Engineer <tspan fill="#B7F34A">·</tspan> Flutter &amp; Mobile <tspan fill="#22D3EE">·</tspan> On-Device AI / RAG <tspan fill="#B7F34A">·</tspan> Full-Stack
+    </text>
+
+    <!-- Animated Neon Rule -->
+    <rect x="84" y="216" width="520" height="2" rx="1" fill="url(#accentLine)"/>
+
+    <!-- Credentials Metadata -->
+    <text x="84" y="248" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+      Aeologic Technologies · ex-Grazitti Interactive · B.Tech CSE (8.56 CGPA)
+    </text>
+    <text x="84" y="272" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      krishnamaurya.tech  |  Noida / Chandigarh, India
+    </text>
+
+    <!-- Right Futuristic Terminal Card -->
+    <g transform="translate(836, 56)">
+      <rect width="308" height="224" rx="14" fill="#070B09" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <rect x="0" y="0" width="308" height="36" rx="14" fill="#0E1512"/>
+      <rect x="0" y="24" width="308" height="12" fill="#0E1512"/>
+      <circle cx="20" cy="18" r="4.5" fill="#EF4444" fill-opacity="0.85"/>
+      <circle cx="36" cy="18" r="4.5" fill="#F59E0B" fill-opacity="0.85"/>
+      <circle cx="52" cy="18" r="4.5" fill="#22C55E" fill-opacity="0.85"/>
+      <text x="72" y="22" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">telemetry://engineer.ts</text>
+      <line x1="0" y1="36" x2="308" y2="36" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+      <text x="18" y="64" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">export const <tspan fill="#FBBF24">stack</tspan> = {</text>
+      <text x="28" y="90" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">mobile: <tspan fill="#B7F34A">"Flutter · BLoC · FFI"</tspan>,</text>
+      <text x="28" y="114" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">ai:     <tspan fill="#22D3EE">"Ollama · RAG · Whisper"</tspan>,</text>
+      <text x="28" y="138" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">web:    <tspan fill="#B7F34A">"React · Next.js · TS"</tspan>,</text>
+      <text x="28" y="162" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">api:    <tspan fill="#22D3EE">"FastAPI · Node · Socket"</tspan></text>
+      <text x="18" y="186" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">};</text>
+
+      <!-- Blinking Cursor -->
+      <text x="18" y="208" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">&gt; status: <tspan fill="#B7F34A">ready_to_ship</tspan></text>
+      <rect x="176" y="198" width="7" height="12" rx="1" fill="#B7F34A">
+        <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+      </rect>
+    </g>
   </g>
 </svg>

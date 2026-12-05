@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="44" viewBox="0 0 920 44" fill="none">
+  <rect x="1" y="1" width="918" height="42" rx="10" fill="#080C0A" stroke="#B7F34A" stroke-opacity="0.28"/>
+  <circle cx="24" cy="22" r="4" fill="#22D3EE">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="27" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">~/onlykrishna $</text>
+
+  <!-- Line 1 -->
+  <text x="182" y="27" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" opacity="0">
+    Building cross-platform Flutter apps with Clean Architecture &amp; BLoC
+    <animate attributeName="opacity" values="0;1;1;0;0;0;0" keyTimes="0;0.04;0.29;0.33;0.66;0.99;1" dur="12s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Line 2 -->
+  <text x="182" y="27" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" opacity="0">
+    Engineering on-device local LLM &amp; RAG pipelines (Ollama, llama.cpp, ObjectBox)
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.32;0.34;0.38;0.62;0.66;1" dur="12s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Line 3 -->
+  <text x="182" y="27" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" opacity="0">
+    Shipping full-stack TypeScript web platforms (React, Next.js, Node, FastAPI)
+    <animate attributeName="opacity" values="0;0;0;0;0;1;1;0" keyTimes="0;0.33;0.65;0.67;0.68;0.71;0.96;1" dur="12s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Live Pulse Indicator on Right -->
+  <text x="842" y="26" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">LIVE</text>
+  <circle cx="888" cy="22" r="4" fill="#B7F34A">
+    <animate attributeName="r" values="3;5;3" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
