@@ -99,12 +99,7 @@ I build cross-platform **Flutter** applications, **on-device & cloud AI/RAG** wo
 ### GitHub Activity & Language Footprint
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=onlykrishna&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=B7F34A&icon_color=B7F34A&text_color=C9D1D9" alt="Krishna Maurya GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlykrishna&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=B7F34A&text_color=C9D1D9&langs_count=6" alt="Top Languages" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=onlykrishna&bg_color=0D1117&color=A1AAA3&line=B7F34A&point=F5F7F5&area=true&hide_border=true" alt="Contribution Graph" width="96%" />
+  <img src="./stats.svg" alt="Krishna Maurya GitHub Activity and Language Distribution" width="100%" />
 </p>
 
 ---
