@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F0D"/>
+      <stop offset="100%" stop-color="#101713"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Card: GitHub Activity Snapshot -->
+  <rect x="0" y="0" width="588" height="210" rx="14" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="28" y="38" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="0.05em">GITHUB ACTIVITY SNAPSHOT</text>
+  <line x1="28" y1="54" x2="560" y2="54" stroke="#FFFFFF" stroke-opacity="0.07"/>
+
+  <!-- Stat 1 -->
+  <text x="28" y="106" fill="#F5F7F5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800">148</text>
+  <text x="28" y="130" fill="#A1AAA3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Contributions (12 mo)</text>
+
+  <!-- Stat 2 -->
+  <text x="220" y="106" fill="#B7F34A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800">60</text>
+  <text x="220" y="130" fill="#A1AAA3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Active Coding Days</text>
+
+  <!-- Stat 3 -->
+  <text x="404" y="106" fill="#F5F7F5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800">16</text>
+  <text x="404" y="130" fill="#A1AAA3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Curated Public Repos</text>
+
+  <text x="28" y="176" fill="#626C65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Focus: 8 Flutter/Dart  ·  6 TypeScript/JS  ·  1 Python AI  ·  1 CSS</text>
+
+  <!-- Right Card: Language Distribution -->
+  <rect x="612" y="0" width="588" height="210" rx="14" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="640" y="38" fill="#B7F34A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="0.05em">LANGUAGE DISTRIBUTION (BY PUBLIC REPO)</text>
+  <line x1="640" y1="54" x2="1172" y2="54" stroke="#FFFFFF" stroke-opacity="0.07"/>
+
+  <!-- Stacked Progress Bar (width 532px: 50%=266, 25%=133, 12.5%=66.5, 6.25%=33.25, 6.25%=33.25) -->
+  <rect x="640" y="76" width="264" height="12" rx="6" fill="#00B4AB"/>
+  <rect x="907" y="76" width="131" height="12" rx="3" fill="#3178C6"/>
+  <rect x="1041" y="76" width="65" height="12" rx="3" fill="#F1E05A"/>
+  <rect x="1109" y="76" width="31" height="12" rx="3" fill="#3572A5"/>
+  <rect x="1143" y="76" width="29" height="12" rx="6" fill="#B7F34A"/>
+
+  <!-- Legend Row 1 -->
+  <circle cx="646" cy="122" r="5" fill="#00B4AB"/>
+  <text x="658" y="126" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Dart / Flutter  <tspan fill="#A1AAA3">50.0% (8)</tspan></text>
+
+  <circle cx="906" cy="122" r="5" fill="#3178C6"/>
+  <text x="918" y="126" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">TypeScript  <tspan fill="#A1AAA3">25.0% (4)</tspan></text>
+
+  <!-- Legend Row 2 -->
+  <circle cx="646" cy="154" r="5" fill="#F1E05A"/>
+  <text x="658" y="158" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">JavaScript      <tspan fill="#A1AAA3">12.5% (2)</tspan></text>
+
+  <circle cx="906" cy="154" r="5" fill="#3572A5"/>
+  <text x="918" y="158" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Python      <tspan fill="#A1AAA3">6.25% (1)</tspan></text>
+
+  <!-- Legend Row 3 -->
+  <circle cx="646" cy="184" r="5" fill="#B7F34A"/>
+  <text x="658" y="188" fill="#F5F7F5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">CSS / Web UI    <tspan fill="#A1AAA3">6.25% (1)</tspan></text>
+</svg>
