@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://krishnamaurya.dev">
-    <img src="https://img.shields.io/badge/Portfolio-krishnamaurya.dev-B7F34A?style=flat-square&labelColor=080B0A" alt="Portfolio Website" />
+  <a href="https://krishnamaurya.tech">
+    <img src="https://img.shields.io/badge/Portfolio-krishnamaurya.tech-B7F34A?style=flat-square&labelColor=080B0A" alt="Portfolio Website" />
   </a>
   <a href="https://www.linkedin.com/in/krishna-maurya-77650a22b/">
     <img src="https://img.shields.io/badge/LinkedIn-Krishna_Maurya-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=080B0A" alt="LinkedIn" />
@@ -106,7 +106,7 @@ I build cross-platform **Flutter** applications, **on-device & cloud AI/RAG** wo
 
 ### Connect & Collaborate
 
-- **Portfolio:** [krishnamaurya.dev](https://krishnamaurya.dev)
+- **Portfolio:** [krishnamaurya.tech](https://krishnamaurya.tech)
 - **LinkedIn:** [linkedin.com/in/krishna-maurya-77650a22b](https://www.linkedin.com/in/krishna-maurya-77650a22b/)
 - **Email:** [krishnamaurya2204@gmail.com](mailto:krishnamaurya2204@gmail.com)
 
